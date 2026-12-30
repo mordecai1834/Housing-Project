@@ -1,0 +1,119 @@
+2026-12-29 23:50:34,031 [INFO] Starting Phase 1 Pipeline | DryRun=False | ForceManual=False | Refresh=False | TestDOA=False
+2026-12-29 23:50:34,032 [INFO] [Census ACS Vintage Auto-Detect] Probing year 2026...
+2026-12-29 23:50:34,198 [WARNING] 404 Not Found: https://api.census.gov/data/2026/acs/acs5
+2026-12-29 23:50:34,200 [WARNING] [Census ACS Vintage Auto-Detect] Year 2026 failed: HTTP Timeout
+2026-12-29 23:50:34,200 [INFO] [Census ACS Vintage Auto-Detect] Probing year 2025...
+2026-12-29 23:50:34,326 [WARNING] 404 Not Found: https://api.census.gov/data/2025/acs/acs5
+2026-12-29 23:50:34,327 [WARNING] [Census ACS Vintage Auto-Detect] Year 2025 failed: HTTP Timeout
+2026-12-29 23:50:34,327 [INFO] [Census ACS Vintage Auto-Detect] Probing year 2024...
+2026-12-29 23:50:34,675 [INFO] [Census ACS Vintage Auto-Detect] Successfully resolved latest valid year: 2024
+2026-12-29 23:50:34,676 [INFO] Auto-detected active Census ACS 5-Year vintage: 2024
+2026-12-29 23:50:35,294 [INFO] Pulling County-level ACS for FIPS 55105...
+2026-12-29 23:50:45,489 [INFO] Pulling MCD-level ACS for Rock County subdivisions...
+2026-12-29 23:50:56,367 [INFO] MUNICIPALITY_GEOGRAPHY_MODE='whole_muni': Pulling state:55 place:* for cross-county places...
+2026-12-29 23:51:10,349 [INFO]   [Geography: whole_muni] Beloit city resolved to whole-place geography.
+2026-12-29 23:51:10,355 [INFO]   [Geography: whole_muni] Brodhead city resolved to whole-place geography.
+2026-12-29 23:51:10,361 [INFO]   [Geography: whole_muni] Clinton village resolved to whole-place geography.
+2026-12-29 23:51:10,368 [INFO]   [Geography: whole_muni] Edgerton city resolved to whole-place geography.
+2026-12-29 23:51:10,373 [INFO]   [Geography: whole_muni] Evansville city resolved to whole-place geography.
+2026-12-29 23:51:10,379 [INFO]   [Geography: whole_muni] Footville village resolved to whole-place geography.
+2026-12-29 23:51:10,384 [INFO]   [Geography: whole_muni] Janesville city resolved to whole-place geography.
+2026-12-29 23:51:10,390 [INFO]   [Geography: whole_muni] Milton city resolved to whole-place geography.
+2026-12-29 23:51:10,395 [INFO]   [Geography: whole_muni] Orfordville village resolved to whole-place geography.
+2026-12-29 23:51:10,501 [INFO] ACS Ingestion completed. Final DataFrame shape: (30, 642) (642 columns across 30 rows)
+2026-12-29 23:51:10,501 [INFO]   ACS Table B25002: 6 variables returned (Status: OK)
+2026-12-29 23:51:10,501 [INFO]   ACS Table B25003: 6 variables returned (Status: OK)
+2026-12-29 23:51:10,501 [INFO]   ACS Table B25004: 16 variables returned (Status: OK)
+2026-12-29 23:51:10,501 [INFO]   ACS Table B25024: 22 variables returned (Status: OK)
+2026-12-29 23:51:10,501 [INFO]   ACS Table B25034: 22 variables returned (Status: OK)
+2026-12-29 23:51:10,501 [INFO]   ACS Table B25063: 54 variables returned (Status: OK)
+2026-12-29 23:51:10,501 [INFO]   ACS Table B25064: 2 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B25070: 22 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B25074: 128 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B25075: 54 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B25077: 2 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B25087: 78 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B25091: 46 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B19001: 34 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B19013: 2 variables returned (Status: OK)
+2026-12-29 23:51:10,502 [INFO]   ACS Table B19037: 138 variables returned (Status: OK)
+2026-12-29 23:51:10,535 [INFO] Pulling historical ACS trend tables (['B25001', 'B11001', 'B25003']) for vintages: [2024, 2019, 2014, 2009, 2004]...
+2026-12-29 23:51:21,015 [INFO]   Historical Vintage 2024: OK (1 rows)
+2026-12-29 23:51:30,625 [INFO]   Historical Vintage 2019: OK (1 rows)
+2026-12-29 23:51:40,854 [INFO]   Historical Vintage 2014: OK (1 rows)
+2026-12-29 23:51:49,423 [INFO]   Historical Vintage 2009: OK (1 rows)
+2026-12-29 23:51:49,516 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:49,630 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:49,727 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:49,837 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:49,950 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,054 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,175 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,290 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,435 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,557 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,738 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,855 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:50,976 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:51,108 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:51,238 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:51,367 [WARNING] 404 Not Found: https://api.census.gov/data/2004/acs/acs5
+2026-12-29 23:51:51,370 [WARNING]   Historical Vintage 2004: FAILED or not published
+2026-12-29 23:51:51,637 [WARNING] 404 Not Found: https://www2.census.gov/econ/bps/County/co2026a.txt
+2026-12-29 23:51:53,595 [WARNING] 404 Not Found: https://www2.census.gov/econ/bps/Place/Midwest%20Region/mw2026a.txt
+2026-12-29 23:51:56,309 [INFO] BPS Coverage: 10/29 municipalities do not report permits in BPS.
+2026-12-29 23:51:56,309 [INFO]   -> Brodhead city: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Center town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Fulton town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> La Prairie town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Lima town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Magnolia town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Newark town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Plymouth town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Porter town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,309 [INFO]   -> Spring Valley town: MISSING: does not report permits (not in BPS)
+2026-12-29 23:51:56,333 [INFO] Discovering HUD Entity ID from https://www.huduser.gov/hudapi/public/fmr/listCounties/55...
+2026-12-29 23:51:56,608 [WARNING] HTTP 400 for https://www.huduser.gov/hudapi/public/fmr/listCounties/55: {"error":"Missing or invalid value in the query parameter(s)"}
+2026-12-29 23:51:56,608 [INFO] [HUD Fair Market Rent] Probing year 2026...
+2026-12-29 23:51:56,914 [INFO] [HUD FMR Raw JSON Debug - Year 2026] Top-level keys: ['data']
+2026-12-29 23:51:56,914 [INFO] [HUD FMR Raw JSON Debug - Year 2026] First 500 chars: {"data":{"county_name":"Rock County, WI","counties_msa":"","town_name":"","metro_status":"1.0","metro_name":"Janesville-Beloit, WI","area_name":"Janesville-Beloit, WI MSA","basicdata":{"Efficiency":900,"One-Bedroom":955,"Two-Bedroom":1246,"Three-Bedroom":1596,"Four-Bedroom":1650,"year":"2026"}}}
+2026-12-29 23:51:56,916 [INFO] [HUD Fair Market Rent] Successfully resolved latest valid year: 2026
+2026-12-29 23:51:59,243 [INFO] Processing Realtor.com ZIP Inventory in chunks of 200,000 rows...
+2026-12-29 23:52:19,720 [INFO] WI DOA County Projections: Trying Step 1 (Primary URL: https://doa.wi.gov/DIR/HH_Proj_Co_State_2020-2050.xlsx)...
+2026-12-29 23:52:19,998 [INFO] --- Comprehensive Sheet Scan for doa_county_latest.xlsx (2 sheets) ---
+2026-12-29 23:52:20,002 [ERROR] WI DOA County Projections crashed: 'float' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\ingest\common.py", line 203, in run_source
+    return fn(*a, **kw)
+  File "C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\ingest\doa.py", line 222, in resolve_doa_source
+    valid, val_msg, parsed_sheets, audit = scan_excel_all_sheets(temp_dest, source_key, df_munis)
+                                           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\ingest\doa.py", line 64, in scan_excel_all_sheets
+    c_low = cell.lower()
+            ^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'lower'
+2026-12-29 23:52:20,003 [INFO] WI DOA Municipal Projections: Trying Step 1 (Primary URL: https://doa.wi.gov/DIR/HH_Proj_Muni_2020-2050.xlsx)...
+2026-12-29 23:52:20,470 [INFO] --- Comprehensive Sheet Scan for doa_muni_latest.xlsx (3 sheets) ---
+2026-12-29 23:52:20,473 [ERROR] WI DOA Municipal Projections crashed: 'float' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\ingest\common.py", line 203, in run_source
+    return fn(*a, **kw)
+  File "C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\ingest\doa.py", line 222, in resolve_doa_source
+    valid, val_msg, parsed_sheets, audit = scan_excel_all_sheets(temp_dest, source_key, df_munis)
+                                           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\ingest\doa.py", line 64, in scan_excel_all_sheets
+    c_low = cell.lower()
+            ^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'lower'
+2026-12-29 23:52:20,474 [INFO] [United For ALICE Wisconsin] Probing year 2026...
+2026-12-29 23:52:20,624 [INFO] [United For ALICE Wisconsin] Successfully resolved latest valid year: 2026
+2026-12-29 23:53:23,982 [INFO] Built consolidated Raw_Source_Data.xlsx (15 tabs)
+2026-12-29 23:53:23,987 [INFO] Wrote Run Manifest to C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\raw_data\run_manifest.json
+2026-12-29 23:53:24,011 [INFO] Starting Complete Housing Report Workbook Generation...
+2026-12-29 23:53:24,034 [WARNING] Raw file missing: C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\raw_data\alice_wisconsin__County.csv
+2026-12-29 23:53:24,034 [WARNING] Raw file missing: C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\raw_data\alice__County.csv
+2026-12-29 23:53:24,167 [WARNING] Raw file missing: C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\raw_data\doa_county_households.csv
+2026-12-29 23:53:24,312 [INFO] Loaded 29 municipalities from raw_data/municipalities.csv.
+2026-12-29 23:53:24,323 [WARNING] Raw file missing: C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\raw_data\doa_muni_households.csv
+2026-12-29 23:53:24,323 [WARNING] Raw file missing: C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\raw_data\alice__Subcounty.csv
+2026-12-29 23:53:26,853 [INFO] Successfully generated Master Housing Report Workbook at: C:\Users\louis\OneDrive\Documents\FERC\Housing-Project\housing_project\output\Housing_Report_Tables.xlsx
